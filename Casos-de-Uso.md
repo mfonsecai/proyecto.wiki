@@ -2,7 +2,7 @@
 | -----| ---- |
 | Autor |Mariajose-28-03-2022 |
 | Nombre | AplicaciónCreditoBancario |
-| Descripción | Se construira una aplicación para simular un crédito bancario con los datos de número de identificación, nombres y dinero que desea solicitar. Se asignara un número y una fecha de creación. Se tiene que permitir adicionar o retirar de la cuenta de ahorros. |
+| Descripción | Se construira una aplicación para simular un crédito bancario con los datos de número de identificación, nombres y dinero que desea solicitar. Se asignara un número y una fecha de creación. Se permitira adicionar o retirar de la cuenta de ahorros. |
 | Datos entrada| Nombres completos, numero de identificacion, valor inicial |
 | Datos salida| N/A |
 | Actor | usuario |
