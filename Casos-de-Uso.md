@@ -17,7 +17,7 @@
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-|4. Validar la fecha de creación|
+||4. Validar la fecha de creación|
 | |5. Generar el mensaje de asignación y creación. |
 
 ## Excepciones
