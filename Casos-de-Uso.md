@@ -2,7 +2,7 @@
 | -----| ---- |
 | Autor |Mariajose-28-03-2022 |
 | Nombre | AplicaciónCreditoBancario |
-| Descripción | Construir una aplicación para simular un crédito bancario con los datos de número de identificación, nombres y dinero que desea solicitar. La aplicación debe decirle cuanto es el valor de cuotas mensuales por períodos dependiendo de la cantidad de meses que genere interés. |
+| Descripción | Se construira una aplicación para simular un crédito bancario con los datos de número de identificación, nombres y dinero que desea solicitar. La aplicación debe decirle cuanto es el valor de cuotas mensuales por períodos dependiendo de la cantidad de meses que genere interés. |
 | Datos entrada| Nombres completos, numero de identificacion, valor inicial |
 | Datos salida| N/A |
 | Actor | usuario |
