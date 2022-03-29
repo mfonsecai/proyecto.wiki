@@ -1,3 +1,3 @@
 | Código| Descripción | Usuario | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ01 | Construir una aplicación para simular un crédito bancario con los datos de número de identificación, nombres y dinero que desea solicitar. La aplicación debe decirle cuanto es el valor de cuotas mensuales por períodos dependiendo de la cantidad de meses que genere interés..| El usuario | El desarrollador |
+| RQ01 | Se construira una aplicación para simular un crédito bancario con los datos de número de identificación, nombres y dinero que desea solicitar. La aplicación debe decirle cuanto es el valor de cuotas mensuales por períodos dependiendo de la cantidad de meses que genere interés..| El usuario | El desarrollador |
