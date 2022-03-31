@@ -6,5 +6,5 @@ La aplicación creara una cuenta de ahorros utilizando los datos del usuario don
 | Requerimientos | Versión |
 |------|-----|
 | JDK |1.8 o superior|
-| Base de datos |SqLite|
+
 
