@@ -1,9 +1,9 @@
 | Campo| Información|
 | -----| ---- |
-| Nombre | AplicaciónCreditoBancario |
+| Nombre | Aplicación Credito Bancario |
 | Descripción | Se construirá una aplicación para simular un crédito bancario con los datos de número de identificación, nombres y dinero que desea solicitar. Se asignara un número y una fecha de creación. La aplicación permitirá adicionar o retirar de la cuenta de ahorros. |
 | Datos entrada| Nombres completos, numero de identificación, valor inicial |
-| Datos salida| N/A |
+| Datos salida| Numero de cuenta y fecha de creacion|
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
