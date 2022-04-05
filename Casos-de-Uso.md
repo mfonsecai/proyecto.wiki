@@ -1,28 +1,9 @@
-| Campo| Información|
-| -----| ---- |
-| Nombre | Aplicación Credito Bancario |
-| Descripción | Se construirá una aplicación para simular un crédito bancario con los datos de número de identificación, nombres y dinero que desea solicitar. Se asignara un número y una fecha de creación. La aplicación permitirá adicionar o retirar de la cuenta de ahorros. |
-| Datos entrada| Nombres completos, numero de identificación, valor inicial |
-| Datos salida| Numero de cuenta y fecha de creacion|
-| Actor | Usuario |
-| Requerimiento  base  | RQ01|
-| Precondiciones  | N/A|
-| Postcondiciones | N/A |
-| Mockup| ![mockupcuentas](https://i.picasion.com/pic92/e61ad26f68e57454727512a85bbf58cc.gif)|
-| Autor |Mariajose-28/03/2022 |
-## Flujo
+### Listado general de casos de uso. 
 
-| Actor | Sistema|
-| -----| ---- |
-| 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos. |
-|| 4.Validar el numero y la fecha de creación.||
-| |5. Generar el mensaje de asignación y creación. |
+| Código| Nombre corto | Prioridad | 
+|-------------------------|---------------|-------------------------|
+| [CU01](CU01-crear-cita) | Crear Cuenta.   | Alta | 
+| [CU02](CU02-crear-cita) | Adicionar-Retirar Valor.   | Alta | 
 
-## Excepciones
 
-| Paso | Solución|
-| -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de cuenta de ahorros|
+
