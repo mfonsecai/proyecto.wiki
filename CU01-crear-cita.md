@@ -9,7 +9,7 @@
 | Requerimiento  base  | RQ01| 
 | Precondiciones  | N/A| 
 | Postcondiciones | N/A | 
-| Mockup| ![mockupcuentas](https://i.picasion.com/pic92/e61ad26f68e57454727512a85bbf58cc.gif)| 
+| Mockup| ![mockupcuentas](![image](https://user-images.githubusercontent.com/102571303/162123987-d4e97163-5124-43bf-838d-7328603705c6.png))| 
 | Autor |Mariajose-28/03/2022 | 
 ## Flujo 
 | Actor | Sistema| 
