@@ -8,6 +8,7 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
+|Mockup|
 |Autor|Maria Jose Fonseca Ibañez|
 
 ## Flujo
