@@ -1,7 +1,6 @@
 | Campo| Información|
 | -----| ---- |
 | Nombre | Crear Cuenta |
-|Autor|Maria Jose Fonseca Ibañez|
 | Descripción | Construir una aplicación que creara una cuenta de ahorros con los datos del cliente, tipo de identificación y nombres completos además  se debe contar con un valor inicial, este valor puede empezar por "0", los tipos de identificación son cédula ciudadana (C.C), tarjeta de identidad (T.I) u otro, posteriormente le permitirá adicionar o retirar dinero de la cuenta. |
 | Datos entrada| Nombres completos, tipo de identificación y valor inicial |
 | Datos salida| Numero de asignación |
@@ -9,6 +8,7 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
+|Autor|Maria Jose Fonseca Ibañez|
 
 ## Flujo
 
