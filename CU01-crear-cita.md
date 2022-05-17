@@ -9,7 +9,6 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| |
 
 ## Flujo
 
