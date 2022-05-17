@@ -6,5 +6,8 @@ La aplicación creará una cuenta de ahorros utilizando los datos del usuario:(N
 | Requerimientos | Versión |
 |------|-----|
 | JDK |1.8 o superior|
+| JCalendar |1.4 o superior|
+| JUnit4 |4.8.2 o superior|
+| GestorArchivos||
 
 
