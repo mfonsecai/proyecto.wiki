@@ -8,7 +8,7 @@
 | Requerimiento  base  | RQ03|
 | Precondiciones  | Cuenta Existente|
 | Postcondiciones | N/A |
-|Mockup|![image](https://user-images.githubusercontent.com/102571303/169198564-8fa8cffe-6458-4147-92b5-b17e78836b9d.png)
+|Mockup|![image](https://user-images.githubusercontent.com/102571303/169210829-6972077c-0676-4ccd-a777-e54c3bdbbadb.png)
 |Autor|Maria Jose Fonseca Ibañez|
 
 ## Flujo
