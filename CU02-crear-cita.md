@@ -16,9 +16,9 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Buscar Cuenta"|| 2.1 Validar que los datos no estén vacíos o inconsistentes |
+| 2. Hacer click sobre botón "Buscar Cuenta"| 2.1 Validar que los datos no estén vacíos o inconsistentes |
 | | 2.1 Buscar cuenta de ahorro con numero de identificación|
-|4. Mostrar datos relacionados con el numero de identificación ingresado|
+| 3. Mostrar datos relacionados con el numero de identificación ingresado|
 
 
 ## Excepciones
