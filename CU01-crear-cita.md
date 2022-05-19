@@ -1,7 +1,7 @@
 | Campo| Información|
 | -----| ---- |
-| Nombre | CrearCuenta |
-| Descripción | Construir una aplicación que creara una cuenta de ahorros con los datos del cliente, tipo de identificación y nombres completos además  se debe contar con un valor inicial, este valor puede empezar por "0", los tipos de identificación son cédula ciudadana (C.C), tarjeta de identidad (T.I) u otro, posteriormente le permitirá adicionar o retirar dinero de la cuenta. |
+| Nombre | Crear Cuenta |
+| Descripción | Crear una cuenta de ahorros, con los datos nombre completo, tipo y numero de identificación, monto inicial "Puede ser 0". Luego se asigna automáticamente un número de cuenta y la fecha de creación, posteriormente le permitirá adicionar o retirar dinero de la cuenta. |
 | Datos entrada| Nombres completos, tipo de identificación y valor inicial |
 | Datos salida| Fecha de creación y numero de cuenta  |
 | Actor | Cliente |
