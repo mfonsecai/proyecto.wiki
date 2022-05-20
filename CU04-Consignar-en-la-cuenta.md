@@ -1,6 +1,6 @@
 | Campo| Información|
 | -----| ---- |
-| Nombre | Consignar de la Cuenta |
+| Nombre | Consignar en la Cuenta |
 | Descripción |Consignar dinero en la cuenta de ahorros previamente buscada, se necesita que el monto a consignar sea mayor a 0.|
 | Datos entrada| N/A |
 | Datos salida| N/A |
