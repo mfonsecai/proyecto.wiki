@@ -8,6 +8,6 @@ La aplicación creará una cuenta de ahorros. Par la creación de la cuenta se r
 | JDK |1.8 o superior|
 | JCalendar |1.4 o superior|
 | JUnit4 |4.8.2 o superior|
-| GestorArchivos2||
+| GestorArchivos|2.0|
 
 
