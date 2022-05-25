@@ -2,7 +2,7 @@
 
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [CU01](CU01-crear-cita) | Crear Cuenta.   | Alta | 
+| [CU01](CU01-crear-cuenta) | Crear Cuenta.   | Alta | 
 | [CU02](CU02-crear-cita) | Buscar la Cuenta.   | Media| 
 | [CU03](CU03-crear-cita) | Retirar de la Cuenta.   | Baja | 
 | [CU04](CU04-crear-cita) | Consignar en la Cuenta.   | Baja | 
