@@ -1,6 +1,6 @@
 | Campo| Información|
 | -----| ---- |
-| Nombre | Buscar Cuenta |
+| Nombre | Buscar la Cuenta |
 | Descripción |Se buscara una cuenta existente con el numero de identificación. Si se encuentra una cuenta asociada al numero se mostrara los datos. |
 | Datos entrada| Numero de identificación |
 | Datos salida| N/A |
